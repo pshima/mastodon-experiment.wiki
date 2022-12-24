@@ -4,3 +4,4 @@ This wiki outlines my experience getting Mastodon setup and running it.  This wi
 
 ## Diary
 * [AWS Setup](AWSSetup)
+* [Docker Build](DockerBuild)
