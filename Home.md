@@ -1,1 +1,6 @@
-Welcome to the mastodon-experiment wiki!
+# Mastodon Experiment
+
+This wiki outlines my experience getting Mastodon setup and running it.  This wiki is used as documentation but also as a diary for how it went.
+
+## Diary
+* [AWS Setup](AWSSetup)
